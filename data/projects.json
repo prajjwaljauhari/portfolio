@@ -1,0 +1,30 @@
+[
+  {
+    "title": "AI Automation Pipeline",
+    "rarity": "Epic",
+    "icon": "🤖",
+    "description": "Built an intelligent automation workflow with Python, integrating AI tools for task scheduling, data processing, and smart decision-making.",
+    "tags": ["Python", "AI", "Automation"]
+  },
+  {
+    "title": "DSA Mastery Suite",
+    "rarity": "Legendary",
+    "icon": "🧩",
+    "description": "300+ DSA problems solved across arrays, graphs, DP, strings, and trees — with optimized solutions and detailed explanations.",
+    "tags": ["Python", "DSA", "Algorithms"]
+  },
+  {
+    "title": "Full-Stack Backend",
+    "rarity": "Epic",
+    "icon": "🗄️",
+    "description": "Designed a secure backend with PostgreSQL, JWT/OAuth authentication, Docker containerization, and CI/CD pipeline integration.",
+    "tags": ["PostgreSQL", "JWT", "Docker", "CI/CD"]
+  },
+  {
+    "title": "RAG-Powered Search",
+    "rarity": "Legendary",
+    "icon": "🔍",
+    "description": "Implemented a Retrieval-Augmented Generation system using vector databases and LLMs for intelligent document search and Q&A.",
+    "tags": ["RAG", "Vector DB", "AI", "Python"]
+  }
+]

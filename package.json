@@ -1,0 +1,19 @@
+{
+  "name": "prajjwal-portfolio",
+  "version": "2.0.0",
+  "description": "Retro gaming themed portfolio website for Prajjwal Jauhari",
+  "author": "Prajjwal Jauhari",
+  "license": "MIT",
+  "homepage": "https://github.com/prajjwaljauhari",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/prajjwaljauhari/portfolio"
+  },
+  "keywords": [
+    "portfolio",
+    "retro-gaming",
+    "pixel-art",
+    "canvas",
+    "javascript"
+  ]
+}

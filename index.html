@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prajjwal Jauhari — Retro Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ===== SOCIAL BUTTONS (Top Right) ===== -->
+    <div class="social-corner">
+        <a href="https://github.com/prajjwaljauhari" target="_blank" class="social-btn github-btn" title="GitHub">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/prajjwal-jauhari-a31515320" target="_blank" class="social-btn linkedin-btn" title="LinkedIn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+    </div>
+
+    <!-- ===== RIGHT STATS PANEL ===== -->
+    <div class="right-panel">
+        <div class="rp-title">📊 STATS</div>
+        <div class="rp-stat"><span class="rp-num">18</span><span class="rp-label">Skills</span></div>
+        <div class="rp-stat"><span class="rp-num">4</span><span class="rp-label">Projects</span></div>
+        <div class="rp-stat"><span class="rp-num">2</span><span class="rp-label">Hackathons</span></div>
+        <div class="rp-stat"><span class="rp-num">300+</span><span class="rp-label">DSA Solved</span></div>
+        <div class="rp-divider"></div>
+        <div class="rp-achievement unlocked">🏆 DSA Master</div>
+        <div class="rp-achievement unlocked">🤖 AI Builder</div>
+        <div class="rp-achievement locked">🔒 Full Stack</div>
+    </div>
+
+    <!-- ===== GAME CANVAS ===== -->
+    <canvas id="gameCanvas"></canvas>
+
+    <!-- ===== MOBILE INDICATOR ===== -->
+    <div class="mobile-indicator">
+        <div class="mi-fill" id="mobileFill" style="height:0%"></div>
+    </div>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <div class="main-wrapper">
+
+        <!-- HERO -->
+        <section class="section" id="hero" data-checkpoint="0">
+            <div class="section-inner">
+                <div class="pixel-stars"><span>*</span><span>*</span><span>*</span><span>*</span><span>*</span></div>
+                <div class="hero-badge"><span class="coin"></span> Player 1 — Ready</div>
+                <h1 class="hero-name pixel-text">
+                    <span class="name-line">PRAJJWAL</span>
+                    <span class="name-line accent">JAUHARI</span>
+                </h1>
+                <div class="hero-subtitle">
+                    <span class="sub-item">🎮 BCA '27</span>
+                    <span class="sub-divider">|</span>
+                    <span class="sub-item">⚡ SDE Intern</span>
+                </div>
+                <p class="hero-desc">
+                    Pursuing <strong>BCA (Batch 2024–27)</strong> from
+                    <strong>United Institute of Management</strong>.<br>
+                    Leveling up in Python, DSA, and AI automation.
+                    On a quest to build epic software.
+                </p>
+                <div class="hero-email">
+                    <span class="email-icon">✉</span>
+                    <a href="mailto:prajjwaljauhari99@gmail.com">prajjwaljauhari99@gmail.com</a>
+                </div>
+                <div class="hero-actions">
+                    <a href="#education" class="btn btn-primary">▶ Start Quest</a>
+                    <a href="#skills" class="btn btn-secondary">⚔ View Skills</a>
+                </div>
+                <div class="xp-bar-container">
+                    <div class="xp-label"><span>LVL 2</span><span>BCA · 2024–27</span></div>
+                    <div class="xp-bar"><div class="xp-fill" style="width:45%"></div></div>
+                    <div class="xp-label"><span>XP 1,240</span><span>Next → LVL 3</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EDUCATION -->
+        <section class="section" id="education" data-checkpoint="1">
+            <div class="section-inner">
+                <div class="checkpoint-label"><span class="cp-icon">🏁</span> CHECKPOINT 01</div>
+                <h2 class="section-title pixel-text">
+                    <span class="title-block">EDUCATION</span>
+                    <span class="title-sub">📖 Knowledge Quest</span>
+                </h2>
+                <div class="edu-card">
+                    <div class="edu-ribbon">📜 Current Quest</div>
+                    <div class="edu-icon">🏛</div>
+                    <div class="edu-body">
+                        <div class="edu-institution">United Institute of Management</div>
+                        <div class="edu-degree">Bachelor of Computer Applications (BCA)</div>
+                        <div class="edu-meta">
+                            <span class="meta-item">📅 Batch 2024 – 2027</span>
+                            <span class="meta-item">📍 Prayagraj, India</span>
+                        </div>
+                        <div class="edu-desc">Building a strong foundation in computer science — programming, database management, software engineering, and modern development practices. Actively participating in hackathons, coding challenges, and building real-world projects.</div>
+                        <div class="edu-stats">
+                            <div class="edu-stat"><span class="stat-num">3</span><span class="stat-label">Years</span></div>
+                            <div class="edu-stat"><span class="stat-num">6</span><span class="stat-label">Semesters</span></div>
+                            <div class="edu-stat"><span class="stat-num">∞</span><span class="stat-label">Learning</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section class="section" id="skills" data-checkpoint="2">
+            <div class="section-inner">
+                <div class="checkpoint-label"><span class="cp-icon">⚔️</span> CHECKPOINT 02</div>
+                <h2 class="section-title pixel-text">
+                    <span class="title-block">SKILL TREE</span>
+                    <span class="title-sub">🛠 Abilities Unlocked</span>
+                </h2>
+                <div id="skillsContent">
+                    <!-- Fallback if JSON fails to load -->
+                    <div style="text-align:center; padding:30px; color:#666;">
+                        <span style="font-size:24px;">⌛</span>
+                        <p style="margin-top:10px; font-size:14px;">Loading skills...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="section" id="projects" data-checkpoint="3">
+            <div class="section-inner">
+                <div class="checkpoint-label"><span class="cp-icon">🏆</span> CHECKPOINT 03</div>
+                <h2 class="section-title pixel-text">
+                    <span class="title-block">PROJECTS</span>
+                    <span class="title-sub">🎯 Quests Completed</span>
+                </h2>
+                <div id="projectsContent">
+                    <!-- Fallback if JSON fails to load -->
+                    <div style="grid-column:1/-1; text-align:center; padding:30px; color:#666;">
+                        <span style="font-size:24px;">⌛</span>
+                        <p style="margin-top:10px; font-size:14px;">Loading projects...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="section" id="contact" data-checkpoint="4">
+            <div class="section-inner">
+                <div class="checkpoint-label"><span class="cp-icon">🎯</span> FINAL CHECKPOINT</div>
+                <h2 class="section-title pixel-text">
+                    <span class="title-block">CONTACT</span>
+                    <span class="title-sub">📡 Summon Me</span>
+                </h2>
+                <div class="contact-card">
+                    <div class="contact-character">
+                        <div class="pixel-face">
+                            <div class="pf-eye left"></div>
+                            <div class="pf-eye right"></div>
+                            <div class="pf-mouth"></div>
+                        </div>
+                    </div>
+                    <div class="contact-info">
+                        <div class="contact-item"><span class="ci-icon">✉</span><a href="mailto:prajjwaljauhari99@gmail.com">prajjwaljauhari99@gmail.com</a></div>
+                        <div class="contact-item"><span class="ci-icon">🐙</span><a href="https://github.com/prajjwaljauhari" target="_blank">github.com/prajjwaljauhari</a></div>
+                        <div class="contact-item"><span class="ci-icon">💼</span><a href="https://www.linkedin.com/in/prajjwal-jauhari-a31515320" target="_blank">linkedin.com/in/prajjwal-jauhari</a></div>
+                        <div class="contact-item"><span class="ci-icon">📍</span><span>Prayagraj, India</span></div>
+                    </div>
+                    <div class="contact-buttons">
+                        <a href="mailto:prajjwaljauhari99@gmail.com" class="btn btn-primary">📧 Send Mail</a>
+                        <a href="https://github.com/prajjwaljauhari" target="_blank" class="btn btn-github">🐙 GitHub</a>
+                        <a href="https://www.linkedin.com/in/prajjwal-jauhari-a31515320" target="_blank" class="btn btn-linkedin">💼 LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <div class="footer">
+            <span class="footer-pixel">◈</span>
+            Prajjwal Jauhari &bull; BCA '27 &bull; United Institute of Management
+            <span class="footer-pixel">◈</span><br>
+            <span class="footer-credit">Built with ❤ &amp; 🎮 Retro Vibes</span>
+        </div>
+    </div>
+
+    <!-- Scripts — order matters: modules first, main last -->
+    <script src="js/sprites.js"></script>
+    <script src="js/particles.js"></script>
+    <script src="js/canvas.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

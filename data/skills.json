@@ -1,0 +1,77 @@
+[
+  {
+    "category": "Languages & Core",
+    "icon": "🐍",
+    "level": 5,
+    "skills": [
+      { "name": "Python", "tier": "mastered" },
+      { "name": "OOPs", "tier": "advanced" },
+      { "name": "System Designing", "tier": "advanced" }
+    ]
+  },
+  {
+    "category": "Problem Solving",
+    "icon": "🧩",
+    "level": 5,
+    "skills": [
+      { "name": "300+ DSA", "tier": "mastered" },
+      { "name": "Arrays & Strings", "tier": "advanced" },
+      { "name": "Graphs & Trees", "tier": "advanced" },
+      { "name": "Dynamic Prog.", "tier": "advanced" },
+      { "name": "Greedy & DP", "tier": "intermediate" }
+    ]
+  },
+  {
+    "category": "Database & Storage",
+    "icon": "🗄️",
+    "level": 4,
+    "skills": [
+      { "name": "MongoDB", "tier": "advanced" },
+      { "name": "PostgreSQL", "tier": "advanced" },
+      { "name": "Vector DB", "tier": "intermediate" }
+    ]
+  },
+  {
+    "category": "Auth & Security",
+    "icon": "🔐",
+    "level": 4,
+    "skills": [
+      { "name": "JWT", "tier": "advanced" },
+      { "name": "OAuth 2.0", "tier": "advanced" },
+      { "name": "REST API", "tier": "intermediate" },
+      { "name": "JSON API", "tier": "intermediate" }
+    ]
+  },
+  {
+    "category": "DevOps & Tools",
+    "icon": "🚀",
+    "level": 4,
+    "skills": [
+      { "name": "Docker", "tier": "advanced" },
+      { "name": "CI/CD", "tier": "advanced" },
+      { "name": "Git/GitHub", "tier": "advanced" },
+      { "name": "API Dev", "tier": "mastered" }
+    ]
+  },
+  {
+    "category": "AI & Automation",
+    "icon": "🤖",
+    "level": 5,
+    "skills": [
+      { "name": "RAG", "tier": "advanced" },
+      { "name": "AI Automation", "tier": "advanced" },
+      { "name": "Codex", "tier": "advanced" },
+      { "name": "Claude Code", "tier": "advanced" },
+      { "name": "Antigravity", "tier": "advanced" }
+    ]
+  },
+  {
+    "category": "Achievements",
+    "icon": "🏆",
+    "level": 5,
+    "skills": [
+      { "name": "2x Hackathon", "tier": "achievement" },
+      { "name": "Git Version Control", "tier": "advanced" }
+    ]
+  }
+]

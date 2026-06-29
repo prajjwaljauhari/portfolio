@@ -1,0 +1,32 @@
+{
+  "name": "Prajjwal Jauhari",
+  "firstName": "PRAJJWAL",
+  "lastName": "JAUHARI",
+  "title": "BCA Student & SDE Intern",
+  "email": "prajjwaljauhari99@gmail.com",
+  "location": "Prayagraj, India",
+  "badge": "Player 1 — Ready",
+  "subtitle": ["🎮 BCA '27", "⚡ SDE Intern"],
+  "description": "Pursuing <strong>BCA (Batch 2024–27)</strong> from <strong>United Institute of Management</strong>. Leveling up in Python, DSA, and AI automation. On a quest to build epic software.",
+  "education": {
+    "institution": "United Institute of Management",
+    "degree": "Bachelor of Computer Applications (BCA)",
+    "batch": "2024 – 2027",
+    "description": "Building a strong foundation in computer science — programming, database management, software engineering, and modern development practices. Actively participating in hackathons, coding challenges, and building real-world projects.",
+    "stats": { "years": "3", "semesters": "6", "learning": "∞" }
+  },
+  "social": {
+    "github": "https://github.com/prajjwaljauhari",
+    "linkedin": "https://www.linkedin.com/in/prajjwal-jauhari-a31515320"
+  },
+  "xp": { "level": 2, "current": 1240, "next": "LVL 3", "progress": 45 },
+  "stats": {
+    "skills": 18, "projects": 4, "hackathons": 2, "dsaSolved": "300+",
+    "achievements": [
+      { "name": "DSA Master", "unlocked": true },
+      { "name": "AI Builder", "unlocked": true },
+      { "name": "Full Stack", "unlocked": false }
+    ]
+  },
+  "checkpointLabels": ["Home", "Education", "Skills", "Projects", "Contact"]
+}
